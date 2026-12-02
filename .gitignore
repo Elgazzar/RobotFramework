@@ -13,15 +13,13 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Robot Framework test outputs
-Results/*
-!Results/.gitkeep
+# Robot Framework test outputs (outside Results/)
 Tests/results/
-output.xml
-log.html
-report.html
-pabot_results/
-selenium-screenshot-*.png
+/output.xml
+/log.html
+/report.html
+/pabot_results/
+/selenium-screenshot-*.png
 *.log
 
 # OS files
