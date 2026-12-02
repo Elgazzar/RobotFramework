@@ -19,7 +19,7 @@ RobotFramework/
 │   └── PO/                     # Page Object files (.robot)
 │       ├── HomePage.robot
 │       └── ResultsPage.robot
-└── Results/                    # Generated test reports (gitignored)
+└── Results/                    # Generated test reports (folder kept via .gitkeep; reports gitignored)
 ```
 
 ---

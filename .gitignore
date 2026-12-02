@@ -14,8 +14,9 @@ __pycache__/
 *$py.class
 
 # Robot Framework test outputs
-Results/
-results/
+Results/*
+!Results/.gitkeep
+Tests/results/
 output.xml
 log.html
 report.html
