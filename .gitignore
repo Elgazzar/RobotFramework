@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs & editors
+.idea/
+.vscode/
+*.iml
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Robot Framework test outputs
+Results/
+results/
+output.xml
+log.html
+report.html
+pabot_results/
+selenium-screenshot-*.png
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

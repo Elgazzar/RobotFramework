@@ -1,0 +1,6 @@
+robotframework>=7.0
+robotframework-seleniumlibrary>=6.5
+# Optional libraries (uncomment when needed):
+# robotframework-databaselibrary
+# robotframework-requests
+# robotframework-browser
